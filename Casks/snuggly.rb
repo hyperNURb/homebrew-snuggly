@@ -1,6 +1,6 @@
 cask "snuggly" do
-  version "1.4.3"
-  sha256 "6c4004ff180bae6047e20f603679b100f91035b6e37c6a0cf6d9007ec8e7be24"
+  version "1.4.4"
+  sha256 "46bc794d3274b4354f2be3a5714f0abb20d54fcfdcf1ea8cba24d1c805e5943e"
 
   url "https://snuggly.uikraft.com/Snuggly-#{version}.zip"
   name "Snuggly"
